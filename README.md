@@ -21,7 +21,7 @@
 | القرية الليلية | يهاجم في قرية البنّاء |
 | عاصمة القبيلة | يلعب هجمات غارة نهاية الأسبوع لكل حساب |
 | مباريات القبيلة | يختار المهام التي يقدر يلعبها وينفذها |
-| طلب القوات والتبرع | يطلب قوات القلعة لحساباتك، وفيه وضع للتبرع في محادثة القبيلة، ومنه التبرع بآلات الحصار |
+| طلب القوات والتبرع | يطلب قوات القلعة لحساباتك، وفيه وضع للتبرع في محادثة القبيلة |
 | مدير العمال | يرقّي المباني والأبطال بالعمال الفاضيين، بالترتيب الذي تختاره لكل قرية |
 | المختبر والحيوانات | يرقّي القوات والتعاويذ في المختبر، والحيوانات في بيت الحيوانات |
 | ترقية الأسوار | يرقّي الأسوار بالذهب أو الإكسير، والمستوى الذي تختاره |
@@ -75,7 +75,7 @@
 - **Army training** — trains your saved army before each attack, siege machine included.
 - **Multiple accounts** — moves to the next account when one's storages are full.
 - **Builder Base** attacks, **Clan Capital** raid weekend, **Clan Games** tasks.
-- **Troop requests and donations**, including siege machines.
+- **Troop requests and donations** — requests Clan Castle troops for your accounts, and a mode that donates in the clan chat.
 - **Builder manager, Laboratory and Pet House** upgrades in the order you choose for each village.
 - **Wall upgrades** with gold or elixir.
 - **Telegram** notifications and remote start/stop from your phone.

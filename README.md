@@ -8,7 +8,7 @@
 
 - الموقع: https://bunnybot.hasanmdaraty.cc
 - التحميل: [آخر إصدار](../../releases/latest) — أو من الموقع
-- الإصدار الحالي: **1.9.6** · Windows 10 / 11
+- الإصدار الحالي: **1.9.7** · Windows 10 / 11
 
 ## ماذا يفعل
 
@@ -66,7 +66,7 @@
 
 - Website: https://bunnybot.hasanmdaraty.cc
 - Download: [latest release](../../releases/latest)
-- Current version: **1.9.6** · Windows 10 / 11
+- Current version: **1.9.7** · Windows 10 / 11
 
 ## Features
 
